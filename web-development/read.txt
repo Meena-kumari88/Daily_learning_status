@@ -7,3 +7,23 @@ Before giving a response, the server usually needs to process the request.
 A Response is when the server sends back what the client asked for.
 
 Request → Processing → Response
+
+
+Internet
+The internet is a network that connects devices globally
+Every device on the internet has a unique IP address
+These addresses help devices find and talk to each other
+
+- IP Address(Internet Protocol)
+An IP Address is a unique number given to every device when it connects to the internet or any network. It works like an address so that other devices know where to send messages.
+Example of an IP address: 192.168.1.1
+
+Web Server = software that runs on a computer and makes the website files stored on that computer available online
+
+Web Browser = the client that opens and displays websites to users, finds the right server using DNS, and fetches the website files
+
+The Role of HTTP
+- A browser and a web server communicate, they need a common language to understand each other. This language is called HTTP — Hypertext Transfer Protocol.
+HTTP stands for Hypertext Transfer Protocol.
+It defines how browsers and servers send and receive messages.
+Without HTTP, web communication would not work.
