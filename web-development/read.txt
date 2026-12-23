@@ -1,0 +1,9 @@
+Request and Response
+- Request
+A Request is when the client asks the server for something.
+- Processing
+Before giving a response, the server usually needs to process the request.
+- Response
+A Response is when the server sends back what the client asked for.
+
+Request → Processing → Response
